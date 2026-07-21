@@ -1,0 +1,124 @@
+body {
+    font-family: "Segoe UI", Arial;
+    background: #f4f6f8;
+    margin: 0;
+    padding: 30px;
+}
+
+.hero {
+    background: #1f2933;
+    padding: 40px;
+    border-radius: 10px;
+    text-align: center;
+    color: white;
+}
+
+.title-box {
+    position: relative;
+    display: inline-block;
+}
+
+.title-box h1 {
+    font-size: 50px;
+    margin: 0;
+    position: relative;
+    z-index: 2;           /* stays on top */
+}
+
+.tagline {
+    font-size:14px;
+    font-style:italic;
+    color:#e5e7eb;
+    margin-top:6px;
+    padding-left:320px;
+}
+
+.section-gap {
+    margin-top: 25px;
+}
+
+.center-heading {
+    text-align: center;
+}
+
+.card-container p {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    width: 65%;
+    margin: 15px auto;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.no-events {
+    text-align: center;
+    font-style: italic;
+    color: #555;
+}
+
+.action-section {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.action-card {
+    padding: 15px 40px;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.admin-card { background: #374151; }
+.student-card { background: #059669; }
+
+.form-card {
+    background: white;
+    padding: 22px;
+    width: 65%;
+    margin: auto;
+    border-radius: 12px;
+}
+
+.grid-form {
+    display: grid;
+    gap: 14px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+}
+
+.primary-btn {
+    margin-top: 18px;
+    padding: 14px;
+    background: #1f2933;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.primary-btn:hover {
+    opacity: 0.9;
+}
+
+.settings-card {
+    width: 65%;
+    margin: 18px auto;
+    padding: 16px;
+    background: white;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.secondary-btn {
+    padding: 10px 25px;
+    background: #374151;
+    color: white;
+    border: none;
+    border-radius: 8px;
+}

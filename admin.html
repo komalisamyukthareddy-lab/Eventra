@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin - EVENTRA</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<script>
+    const stored = localStorage.getItem("adminPass") || "admin123";
+    const entered = prompt("Enter Admin Password");
+
+    if (entered !== stored) {
+        alert("Access Denied");
+        window.location.href = "index.html";
+    }
+</script>
+
+<h2 class="center-heading section-gap">Admin Dashboard</h2>
+
+<div class="form-card grid-form">
+
+    <div class="form-row">
+        <label>Event Title</label>
+        <input id="name">
+    </div>
+
+    <div class="form-row">
+        <label>Event Date</label>
+        <input type="date" id="eventDate">
+    </div>
+
+    <div class="form-row">
+        <label>Registration Opens</label>
+        <input type="date" id="regOpen">
+    </div>
+
+    <div class="form-row">
+        <label>Registration Closes</label>
+        <input type="date" id="regClose">
+    </div>
+
+    <div class="form-row">
+        <label>Entry Fee</label>
+        <input id="fee">
+    </div>
+
+    <div class="form-row">
+        <label>Prize Pool</label>
+        <input id="prize">
+    </div>
+
+    <div class="form-row">
+        <label>Activities</label>
+        <textarea id="activities"></textarea>
+    </div>
+
+    <button class="primary-btn" onclick="addEvent()">Create Event</button>
+</div>
+
+<div class="settings-card">
+    <h4>Admin Settings</h4>
+    <button class="secondary-btn" onclick="changePassword()">Change Admin Password</button>
+</div>
+
+<h3 class="center-heading section-gap">All Events</h3>
+<div id="adminEvents" class="card-container"></div>
+
+<script src="js/script.js"></script>
+<script>showAdminEvents();</script>
+
+</body>
+</html>
